@@ -1,0 +1,11 @@
+numpy
+pandas
+scipy
+matplotlib
+seaborn
+joblib
+geopandas
+pyproj
+matplotlib-scalebar
+scikit-posthocs
+openpyxl
